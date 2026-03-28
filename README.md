@@ -2,7 +2,7 @@
 
 This project is a robust QA Automation Framework built using **Python, Selenium, and PyTest**, following the **Page Object Model (POM)** design pattern.
 
-It simulates real-world QA practices by covering both **UI automation (end-to-end user flows)** and **API testing**, with a focus on scalability, maintainability, and reusability.
+It simulates real world QA practices by covering both **UI automation (end-to-end user flows)** and **API testing**, with a focus on scalability, maintainability, and reusability.
 
 
 
@@ -13,22 +13,22 @@ It simulates real-world QA practices by covering both **UI automation (end-to-en
 * **Test Framework:** PyTest
 * **API Testing:** Requests
 * **Design Pattern:** Page Object Model (POM)
-* **CI/CD Ready:** Jenkins (integration-ready)
+* **CI/CD Ready:** Jenkins (integration ready)
 * **Version Control:** Git
 
 
 
 ## Project Structure
 
-qa-automation-framework/
-│
-├── tests/              # UI & API test cases
-├── pages/              # Page Object classes
-├── utils/              # WebDriver setup & utilities
-├── config/             # Configuration files
-├── conftest.py         # PyTest fixtures & setup
-├── requirements.txt    # Project dependencies
-├── pytest.ini          # PyTest configuration
+qa_automation_framework/  
+│  
+├── tests/              # UI & API test cases  
+├── pages/              # Page Object classes  
+├── utils/              # WebDriver setup & utilities  
+├── config/             # Configuration files  
+├── conftest.py         # PyTest fixtures & setup  
+├── requirements.txt    # Project dependencies  
+├── pytest.ini          # PyTest configuration  
 └── README.md           # Project documentation
 
 
@@ -80,8 +80,8 @@ qa-automation-framework/
 
 ### 1. Clone the Repository
 
-git clone https://github.com/your-username/qa-automation-framework.git
-cd qa-automation-framework
+git clone https://github.com/K-Sushant/qa_automation_framework.git  
+cd qa_automation_framework
 
 ### 2. Install Dependencies
 
@@ -101,7 +101,7 @@ pytest
 * Designed reusable and modular test structure
 * Easily extendable for CI/CD pipelines
 
----
+
 
 ## Future Enhancements
 
@@ -110,9 +110,9 @@ pytest
 * Enable cross-browser testing
 * Dockerize test execution environment
 
----
+
 
 ## Author
 
-**Sushant Karmakar**
+**Sushant Karmakar**  
 QA Automation Engineer
